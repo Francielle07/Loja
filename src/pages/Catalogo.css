@@ -1,0 +1,36 @@
+.catalogo-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.catalogo-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.catalogo-conteudo {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 30px;
+}
+
+@media (max-width: 768px) {
+  .catalogo-conteudo {
+    grid-template-columns: 1fr;
+  }
+}
+
+.grid-produtos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.status-carregando {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #666;
+  padding: 40px;
+}
